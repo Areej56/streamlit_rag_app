@@ -58,14 +58,18 @@ streamlit-rag-app/
 
 
 ▶️ How to Run the Application
+
 1️⃣ Clone the repository
+
 git clone https://github.com/Areej56/streamlit-rag-app.git
 cd streamlit-rag-app
 
 2️⃣ Install dependencies
+
 pip install -r requirements.txt
 
 3️⃣ Run the Streamlit app
+
 streamlit run streamlit_rag_app.py
 
 🧪 How It Works
